@@ -15,7 +15,7 @@ agent with a greedy test (ε = 0, 100 episodes).
 | Experiment | Result (greedy test, mean ± std over seeds) |
 |---|---|
 | Best agent: 40 bins, 50,000 episodes | **−114.7 ± 8.6**, 2 of 5 seeds solve the task (≥ −110) |
-| Article's settings (Table II), 12 bins, 5 seeds | −154 ± 22 instead of the article's −108; best of 25 runs: −121 |
+| Article's settings (Table II), 12 bins, 20,000 episodes, 5 seeds | −154 ± 22 instead of the article's −108; best of 25 runs: −121 |
 | Bins study (50,000 episodes) | 6 bins −159 · 12 bins −157 · 20 bins −141 · 40 bins −115 |
 | Q-learning vs SARSA (40 bins) | −115 ± 9 vs −123 ± 5: Q-learning higher, SARSA more stable |
 | Exploration | ε starting at 0.1 instead of 1.0 finds the goal 3–9× sooner |
@@ -24,12 +24,12 @@ All tables and figures are produced by `notebooks/02_results_analysis.ipynb` fro
 
 ## Team
 
-- P1: <name> – Project lead, integration, README
-- P2: <name> – Environment & discretization
-- P3: <name> – Q-learning agent
-- P4: <name> – Experiments & hyperparameters
-- P5: <name> – Results & plots
-- P6: <name> – Literature, report & slides
+- P1: Med Ben Lakhal – Project lead, integration, README
+- P2: Yasser Chebi – Environment & discretization
+- P3: Med Aziz Arfaoui – Q-learning agent
+- P4: Eya Frikha – Experiments & hyperparameters
+- P5: Youssef Jaouani – Results & plots
+- P6: Med Housayn Bouaziz – Literature, report & slides
 
 ## Installation
 
@@ -112,7 +112,7 @@ mountaincar-qlearning/
 │   └── 02_results_analysis.ipynb          all result tables, figures, convergence analysis
 ├── results/                  one CSV of rewards per run + summaries (written by the scripts)
 ├── report/                   final report (PDF) and report/figures/ (written by the notebooks)
-├── slides/                   validation and final presentations (.pptx)
+├── slides/                   validation (.pptx) and final presentation (.pdf)
 ├── requirements.txt          exact library versions
 └── README.md
 ```
