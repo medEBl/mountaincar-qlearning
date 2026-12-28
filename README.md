@@ -33,7 +33,7 @@ All tables and figures are produced by `notebooks/mountain_car.ipynb` from the C
 
 ## Installation
 
-Requires Python 3.10 or newer (developed with Python 3.14).
+Requires Python 3.12 or newer (developed with Python 3.14).
 
 **Windows (PowerShell)**
 ```powershell
@@ -52,7 +52,7 @@ git clone https://github.com/medEBl/mountaincar-qlearning.git
 cd mountaincar-qlearning
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+grep -v pywinpty requirements.txt | pip install -r /dev/stdin   # pywinpty is Windows-only
 ```
 
 Quick check (prints the environment and two baseline agents, no training):
