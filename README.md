@@ -20,7 +20,7 @@ agent with a greedy test (ε = 0, 100 episodes).
 | Q-learning vs SARSA (40 bins) | −115 ± 9 vs −123 ± 5: Q-learning higher, SARSA more stable |
 | Exploration | ε starting at 0.1 instead of 1.0 finds the goal 3–9× sooner |
 
-All tables and figures are produced by `notebooks/02_results_analysis.ipynb` from the CSV files in `results/`.
+All tables and figures are produced by `notebooks/mountain_car.ipynb` from the CSV files in `results/`.
 
 ## Team
 
@@ -87,7 +87,7 @@ Options of `train.py`:
 
 Then regenerate every table and figure (no retraining):
 ```bash
-jupyter nbconvert --to notebook --execute --inplace notebooks/01_environment_exploration.ipynb notebooks/02_results_analysis.ipynb
+jupyter nbconvert --to notebook --execute --inplace notebooks/mountain_car.ipynb
 ```
 
 **Note on the article's "decay" parameter.** The article does not define it. `reproduce_paper.py` assumes the
@@ -108,10 +108,9 @@ mountaincar-qlearning/
 │   ├── run_bins_long.py      experiment 4 (bins, 50,000 episodes)
 │   └── run_sarsa.py          experiment 5 (SARSA vs Q-learning)
 ├── notebooks/
-│   ├── 01_environment_exploration.ipynb   environment study and figures
-│   └── 02_results_analysis.ipynb          all result tables, figures, convergence analysis
+│   └── mountain_car.ipynb    environment study, then all result tables, figures, convergence analysis
 ├── results/                  one CSV of rewards per run + summaries (written by the scripts)
-├── report/                   final report (PDF) and report/figures/ (written by the notebooks)
+├── report/                   final report (PDF) and report/figures/ (written by the notebook)
 ├── slides/                   validation (.pptx) and final presentation (.pdf)
 ├── requirements.txt          exact library versions
 └── README.md
